@@ -1,0 +1,137 @@
+Phase 1 সম্পন্ন
+Phase 1 Completed
+PROJECT PROGRESS
+
+Current Phase: Phase 1 — Completed
+
+Completed Phases:
+
+- Phase 1: Project Setup and Dataset Verification
+
+Completed Tasks:
+- R এবং RStudio Setup।
+- Project Folder তৈরি এবং Working Directory সেট।
+- twitter_training.csv Import।
+- Column Rename।
+- Dataset Structure এবং Dimensions যাচাই।
+- Missing ও Whitespace Values শনাক্ত।
+- Problematic Rows গণনা।
+- Sentiment Class Distribution পরীক্ষা ও Graph তৈরি।
+- Complete Duplicate Rows শনাক্ত।
+- Duplicate Tweet Text শনাক্ত।
+- Short Tweet পরীক্ষা।
+- Unique Entity এবং Entity Distribution পরীক্ষা।
+Important Verified Results:
+Metric	Result
+Total Rows	74,682
+Total Columns	4
+Unique Entities	32
+Missing Tweet Text (NA)	686
+Whitespace-only Text	172
+Total Problematic Rows	858
+Problematic Percentage	1.15%
+Complete Duplicate Rows	2,700
+Duplicate Tweet Text	4,334
+Tweets with 1–2 Words	4,253
+
+Sentiment Distribution:
+Sentiment	Count
+Irrelevant	12,990
+Negative	22,542
+Neutral	18,318
+Positive	20,832
+
+Files Created or Modified:
+- R_Code/main.R
+- Original Dataset অপরিবর্তিত।
+Pending Tasks:
+- Dataset Introduction Report তৈরি।
+- Attribute Description Table তৈরি।
+- Data Quality Issues-এর বিস্তারিত Analysis।
+- Statistical Description এবং EDA।
+Next Action: Phase 2 — Dataset Introduction.
+
+Current Phase: Phase 3 — Data Quality Assessment
+
+Completed Phases: Phase 1, Phase 2
+
+Completed Tasks:
+- Dataset source ও information
+- Dataset attributes table
+- Target variable ও class distribution
+- Sentiment distribution graph
+- Graph interpretation
+- Dataset purpose ও learning technique
+
+Important Verified Results:
+- Total rows: 74,682
+- Total columns: 4
+- Unique entities: 32
+- Sentiment classes: 4
+
+Files Created or Modified: R_Code/main.R, Overleaf-এর main.tex, images/Sentiment_Class_Distribution.png
+
+Pending Tasks: Data quality assessment, EDA, preprocessing, train-test split এবং final report।
+Next Action: Missing Values-এর বিস্তারিত assessment।
+
+Phase 3: Data Quality Assessment
+Completed
+
+100%
+
+
+যেসব Analysis সম্পন্ন হয়েছে:
+- Missing Values
+- Duplicate Rows and Tweets
+- Noise Analysis (URLs, Mentions, Hashtags, Special Characters, <unk>)
+- Outlier Analysis (IQR and Boxplot)
+- Invalid Value Analysis
+- Freshness Analysis
+- Class Imbalance Analysis
+- Unnormalized Scale Analysis
+
+পরবর্তী Phase
+Phase	কাজ	Status
+1	Project Setup	Complete
+2	Dataset Introduction	Complete
+3	Data Quality Assessment	Complete
+4	Exploratory Data Analysis (EDA)	Complete
+5	Preprocessing Plan	Complete
+6	Data Preprocessing Implementation Complete
+7-9 		Pending
+
+PROJECT PROGRESS REPORT
+Introduction to Data Science Midterm
+Phase 7 Completed
+
+7 / 9 Phases
+
+
+Phases 1–7 completed
+
+Completed phases
+- [x] Phase 1: Project Setup and Dataset Verification
+- [x] Phase 2: Dataset Introduction
+- [x] Phase 3: Data Quality Assessment
+- [x] Phase 4: Exploratory Data Analysis (EDA)
+- [x] Phase 5: Preprocessing Plan
+- [x] Phase 6: Preprocessing Implementation
+- [x] Phase 7: Training and Testing Distribution
+  Remaining phases
+- [ ] Phase 8: Report Finalization
+- [ ] Phase 9: Code Verification and Viva Preparation
+
+Phase 7-এর Final Results
+Item	Final Result
+Cleaned Dataset	70,655
+Training Before Undersampling	56,524
+Training After Undersampling	39,584
+Testing Dataset	14,131
+Each Training Sentiment	9,896
+Train-Test Ratio	80:20
+
+Generated files:
+- Output/Cleaned_Data/train_set_balanced.csv
+- Output/Cleaned_Data/test_set.csv
+- Output/Before_Undersampling.png
+- Output/After_Undersampling.png

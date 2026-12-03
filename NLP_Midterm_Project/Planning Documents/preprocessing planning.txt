@@ -1,0 +1,31 @@
+Missing values, White space - remove rows -> 858
+Duplicate values
+	Duplicate values across all column - remove rows -> 2,700
+	Duplicate values only in tweet_text - keep them
+URLs: URL-গুলোকে একটি common token যেমন URL দিয়ে replace করব।
+Mentions: Username-গুলোকে USER দিয়ে replace করব।s
+Hashtags: # চিহ্নটি সরিয়ে Hashtag-এর মূল শব্দটি রাখব। যেমন #Gaming → Gaming।
+আমার Recommendation:
+- সাধারণ punctuation যেমন !, ?, . এবং emotion বোঝানো symbols রাখব।
+- অপ্রয়োজনীয় special characters সরাব।
+- Text lowercase করব, যাতে GOOD এবং good একইভাবে বিবেচিত হয়।
+দ্বিতীয়ত, <unk> Token:
+
+<unk> সাধারণত unknown word বোঝানোর জন্য ব্যবহৃত একটি token। আমরা এটি Remove করব, কারণ এটি সাধারণত অর্থপূর্ণ Tweet শব্দ নয়।
+
+Outlier - keep it
+
+================================================================================================================================================================
+
+1	Missing/Blank Text	858 Rows Remove
+2	Complete Duplicates	Duplicate Rows Remove
+3	URLs	Replace with URL
+4	Mentions	Replace with USER
+5	Hashtags	Remove #, keep word
+6	Special Characters	Keep useful punctuation, remove unnecessary characters
+7	Uppercase/Lowercase	Convert text to lowercase
+8	<unk> Token	Remove token
+9	Tweet Length Outliers	Keep them
+10	Class Imbalance	No oversampling/undersampling
+11	Invalid Values	No changes required
+12	Normalization	Not required

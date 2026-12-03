@@ -1,0 +1,47 @@
+### Dataset Source and Description
+
+The dataset used in this project is the **Twitter Entity Sentiment Analysis Dataset**, obtained from Kaggle. The dataset was published under the Kaggle username `jp797498e` and is designed for entity-level sentiment analysis of Twitter posts. It contains tweet text, related entities, and sentiment labels. The dataset is available in CSV format and includes four sentiment categories: Positive, Negative, Neutral, and Irrelevant.
+
+**Dataset Source:** https://www.kaggle.com/datasets/jp797498e/twitter-entity-sentiment-analysis
+
+**Platform:** Kaggle  
+**Dataset Owner (Username):** jp797498e  
+**Publication Year:** 2020 (reported in a published research reference; exact original upload date requires confirmation).
+
+### Attribute Table
+
+Attribute	Data Type	Description	Range / Possible Values
+Tweet_ID	Integer	Unique tweet identification number	1–13,200
+Entity	Character	Entity associated with the tweet	32 unique entities
+Sentiment	Character	Sentiment category of the tweet	Positive, Negative, Neutral, Irrelevant
+Tweet_Text	Character	Original text content of the tweet	1–957 characters
+
+Target Variable: Sentiment
+Input Features: Entity, Tweet_Text
+
+### Dataset Purpose and Learning Technique
+
+The main purpose of this dataset is to analyze the sentiment of Twitter posts toward specific entities. It contains tweet text, entity information, and predefined sentiment labels. The dataset belongs to the Natural Language Processing (NLP) domain.
+
+This project is based on Supervised Learning because each tweet has an existing sentiment label. The task is a Multi-class Classification problem with four target classes: Positive, Negative, Neutral, and Irrelevant. The Entity and Tweet_Text attributes provide the input information, while Sentiment is the target variable.
+
+Section 1: Dataset Information — Updated
+Information	Details
+Dataset Name	Twitter Entity Sentiment Analysis
+Dataset Source	Kaggle
+Dataset Owner (Username)	jp797498e
+Dataset Link	Kaggle Dataset
+Access Date	18 October 2026
+File Format	CSV
+Selected File	twitter_training.csv
+Total Records	74,682
+Total Attributes	4
+Domain	Natural Language Processing (NLP)
+Learning Technique	Supervised Learning
+Problem Type	Multi-class Classification
+Target Variable	Sentiment
+Target Classes	Positive, Negative, Neutral, Irrelevant
+
+========================================================================================================================================================================================
+
+

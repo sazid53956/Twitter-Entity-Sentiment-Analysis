@@ -1,0 +1,75 @@
+Project: NLP – Twitter Sentiment Dataset
+Roadmap
+
+প্রধান কাজের ক্রম
+1. Phase 1 — Project Setup & Dataset Verification
+   প্রথমে এটি
+   - Dataset-এর source এবং original link খুঁজে বের করা।
+   - Training ও Validation CSV পরীক্ষা করা।
+   - Dataset-এর structure, columns, rows ও data types বোঝা।
+   - R এবং প্রয়োজনীয় packages প্রস্তুত করা।
+   - Project folder তৈরি করা।
+2. Phase 2 — Dataset Introduction
+   - Dataset-এর পরিচিতি লেখা।
+   - Dataset source, owner, year, domain উল্লেখ করা।
+   - প্রতিটি attribute-এর description ও data type তৈরি করা।
+   - Target variable এবং class distribution বের করা।
+   - Supervised Learning ও Multiclass Classification ব্যাখ্যা করা।
+   Report Section 1
+3. Phase 3 — Data Quality Assessment
+   - Missing values পরীক্ষা।
+   - Duplicate records পরীক্ষা।
+   - Empty text ও inconsistent text পরীক্ষা।
+   - Noise এবং সম্ভাব্য invalid values পরীক্ষা।
+   - Outlier শনাক্ত করা।
+   - Class imbalance পরীক্ষা।
+   - প্রতিটি issue-এর numerical evidence ও graph তৈরি।
+   Report Section 2
+4. Phase 4 — Exploratory Data Analysis (EDA)
+   - Numerical statistical summary।
+   - Categorical frequency table।
+   - Sentiment distribution graph।
+   - Tweet length histogram।
+   - Boxplot।
+   - Entity frequency chart।
+   - প্রয়োজন অনুযায়ী correlation বা অন্যান্য উপযুক্ত analysis।
+   - প্রতিটি graph-এর নিচে interpretation লেখা।
+   Report Section 3
+5. Phase 5 — Preprocessing Plan
+   - কোন issue-এর জন্য কোন technique ব্যবহার করব ঠিক করা।
+   - Missing value handling।
+   - Duplicate removal।
+   - Text normalization।
+   - Noise cleaning।
+   - Outlier handling।
+   - Class imbalance handling-এর পরিকল্পনা।
+   - Technique, alternatives ও reason-সহ table তৈরি।
+   Report Section 4
+6. Phase 6 — Data Preprocessing Implementation
+   - R দিয়ে প্রতিটি preprocessing step implement করা।
+   - Before ও After values বের করা।
+   - Before ও After graphs তৈরি করা।
+   - প্রতিটি পরিবর্তনের ব্যাখ্যা লেখা।
+   - Cleaned dataset তৈরি ও সংরক্ষণ করা।
+   Report Section 5
+7. Phase 7 — Training & Testing Distribution
+   - set.seed() ব্যবহার।
+   - Stratified sampling করা।
+   - 80:20 অথবা 70:30 split করা।
+   - Train ও Test set-এর class distribution পরীক্ষা।
+   - প্রয়োজনে training set-এ balancing করা।
+   - Distribution table ও graph তৈরি।
+   Report Section 6
+8. Phase 8 — Report Finalization
+   - Conclusion লেখা।
+   - Challenges and Future Work লেখা।
+   - References তৈরি।
+   - Cover page এবং Table of Contents তৈরি।
+   - সব graph, table ও code output report-এ যুক্ত করা।
+   Report Sections 7, 8 ও References
+9. Phase 9 — R Code & Viva Preparation
+   - সম্পূর্ণ R script একবারে run করে পরীক্ষা।
+   - Report-এর numbers ও R output মিলিয়ে দেখা।
+   - Code-এর structure guideline অনুযায়ী সাজানো।
+   - Viva-এর সম্ভাব্য প্রশ্ন ও উত্তর প্রস্তুত।
+   - Final PDF ও .R file submission-ready করা।
